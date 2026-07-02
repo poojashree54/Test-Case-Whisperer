@@ -1,0 +1,4 @@
+test-case-whisperer/venv/
+test-case-whisperer/.env
+__pycache__/
+*.pyc
